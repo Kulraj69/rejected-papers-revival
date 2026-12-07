@@ -1,0 +1,1 @@
+{"positions": 6003, "outcome_acc": 0.5808, "probes": {"own_immediate_win": {"probe_acc": 0.7479, "chance": 0.6985}, "opp_threat": {"probe_acc": 0.6991, "chance": 0.6363}, "pieces_played": {"probe_acc": 0.1732, "chance": 0.0583}}}

@@ -1,0 +1,1 @@
+{"states": 4520, "outcome_acc": 0.781, "probes": {"own_immediate_win": {"probe_acc": 0.8296, "chance": 0.5147}, "opp_threat": {"probe_acc": 0.8385, "chance": 0.7183}, "center_own": {"probe_acc": 1.0, "chance": 0.7205}, "n_moves": {"probe_acc": 0.8193, "chance": 0.2987}}}

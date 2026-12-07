@@ -1,0 +1,31 @@
+# Rejected Papers Revival
+
+Independent replications of under-cited and rejected ICLR 2017 submissions (source pool: the PeerRead dataset). Every experiment is CPU-only numpy so anyone can re-run in minutes. Honest results: replications, nulls, and boundary cases, exactly as they came out.
+
+## Results (as of Dec 7, 2026)
+
+| # | Paper | Status | Result | Key numbers |
+|---|-------|--------|--------|-------------|
+| 1 | Regularizing Neural Networks by Penalizing Confident Output Distributions (Pereyra et al.) | rejected ICLR 2017 | **REPLICATES** | MNIST MLP (8k train, 3 seeds), beta=0.5: test acc 0.921 -> 0.937; mean confidence on misclassified examples 0.65 -> 0.35 |
+| 1b | Post-hoc extension (temperature scaling) | new | **NUANCE** | Temperature scaling fixes global ECE (0.33 -> 0.06) but partially undoes the error-specific benefit (err-conf 0.34 -> 0.55); error-detection AUC ~0.92 unchanged. Training-time and post-hoc calibration are complementary, not substitutes |
+| 2 | Adding Gradient Noise Improves Learning for Very Deep Networks (Neelakantan et al.) | rejected ICLR 2017 | **NULL at this scale** | Deep MLP, 3 seeds: 0.942-0.954 without noise vs 0.939-0.946 with. Likely a regime effect (paper targeted very deep nets), not a contradiction |
+| 3 | Neural Data Filter for Bootstrapping SGD (Yang/Tian/Qin/Liu) | rejected ICLR 2017 | **REPLICATES (simplified)** | High-loss 50% filtering reaches 90% acc in 12k samples vs 32k full-data (2.7x less data), final 0.932 vs 0.920; random-filter control plateaus at 0.915 |
+| 4 | Chess Game Concepts Emerge under Weak Supervision: Tic-tac-toe (Zhao et al.) | rejected ICLR 2017 | **REPLICATES** | All 4,520 states, minimax outcome labels only. Linear probes on hidden layer: immediate win 83% (chance 51%), opponent threat 84% (72%), move count 82% (30%) |
+| 4b | Connect Four extension | new | **DEGRADES** | 6,003 random-playout positions, outcome-only labels: outcome acc only 58%; immediate-win probe 74.8% vs 69.9% chance, threat 69.9% vs 63.6%. Under weak labels, tactical concepts become much harder to decode linearly as game complexity grows |
+| 5 | Introducing Active Learning for CNN under the light of Variational Inference | rejected ICLR 2017 | **NULL at this scale** | Entropy-uncertainty acquisition never beats random on MNIST (retrained MLP, 200 -> 1000 labels, 2 seeds): 0.814/0.813 vs random 0.845/0.859 at 1000 labels |
+| 6 | Learning Disentangled Representations in Deep Generative Models | rejected ICLR 2017 | **REPLICATES** | Synthetic shapes (4 factors), VAE disentanglement gap: beta 0.5 -> 0.055, beta 1.0 -> 0.063, beta 4.0 -> 0.173; factor informativeness 0.39 -> 0.58 |
+
+## Method notes
+- Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
+- Every run is fixed-seed and self-contained; each script writes its own `*_results.json`.
+- Nulls are reported as measured, with the most likely regime explanation; none is claimed as a refutation of the original paper.
+
+## Files
+- `confpen_repro.py`, `confpen_posthoc.py` - rows 1, 1b
+- `gradnoise_repro.py`, `gradnoise_deep.py` - row 2
+- `ndf_repro.py` - row 3
+- `ttt_repro.py`, `c4_repro.py` - rows 4, 4b
+- `al_repro.py` - row 5
+- `disent_repro.py` - row 6
+
+Maintained by Kulraj Singh. Issues and corrections welcome.

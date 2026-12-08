@@ -2,7 +2,7 @@
 
 Independent replications of under-cited and rejected ICLR 2017 submissions (source pool: the PeerRead dataset). Every experiment is CPU-only numpy so anyone can re-run in minutes. Honest results: replications, nulls, and boundary cases, exactly as they came out.
 
-## Results (as of Dec 7, 2026)
+## Results (as of Dec 8, 2026)
 
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|
@@ -15,6 +15,8 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 | 5 | Introducing Active Learning for CNN under the light of Variational Inference | rejected ICLR 2017 | **NULL at this scale** | Entropy-uncertainty acquisition never beats random on MNIST (retrained MLP, 200 -> 1000 labels, 2 seeds): 0.814/0.813 vs random 0.845/0.859 at 1000 labels |
 | 6 | Learning Disentangled Representations in Deep Generative Models | rejected ICLR 2017 | **REPLICATES** | Synthetic shapes (4 factors), VAE disentanglement gap: beta 0.5 -> 0.055, beta 1.0 -> 0.063, beta 4.0 -> 0.173; factor informativeness 0.39 -> 0.58 |
 
+| 7 | Prototypical Networks for Few-shot Learning (Snell et al.) | rejected ICLR 2017 | **NULL at this scale** | MNIST split-class few-shot (train digits 0-4, test 5-9), 6,000 episodes, 3 seeds: 1-shot 0.43-0.47 vs pixel 1-NN 0.50; 5-shot 0.60-0.64 vs pixel 1-NN 0.72. The learned embedding never beats raw-pixel distance - 5 training classes and a 2-layer MLP is a much thinner episodic signal than the paper's regime (1,200 Omniglot characters, deep convnet). Regime note, not a refutation: the paper was later vindicated (9,000+ citations) |
+
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
 - Every run is fixed-seed and self-contained; each script writes its own `*_results.json`.
@@ -26,6 +28,7 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 - `ndf_repro.py` - row 3
 - `ttt_repro.py`, `c4_repro.py` - rows 4, 4b
 - `al_repro.py` - row 5
+- `protonet_repro.py` - row 7
 - `disent_repro.py` - row 6
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

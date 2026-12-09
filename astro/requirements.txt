@@ -8,3 +8,7 @@ astropy==8.0.3
 lightkurve==2.6.0
 batman-package==2.5.3
 setuptools==84.2.1
+numba==0.68.1
+pandoramoon==2.1
+requests==2.34.2
+wotan==2.1.1

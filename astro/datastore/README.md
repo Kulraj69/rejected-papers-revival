@@ -55,3 +55,10 @@ Full source URLs / queries and notes per dataset are in `MANIFEST.csv` (`query_o
 (This copy in the public repo holds only the manifest, this README and `scripts/fetch_all.py`. The data lives outside
 the repo in `/workspace/astro-data/` on the box; run `python scripts/fetch_all.py` to rebuild it from the public sources.
 Paths in the manifest are relative to that store root.)
+
+## Supabase copy (planned, not uploaded yet)
+Target: project `kulrajbuilds` (free plan), private Storage bucket `astro-data` (created Dec 9, 2026, empty).
+`scripts/upload_supabase.py --plan` builds a compressed upload list in `.upload_stage/` outside git: 152 objects,
+203 MB, largest object 37 MB (under the 50 MB per-file limit, so no splitting). The frozen `snapshots_2026-12-09_paper_runs/`
+copies are left out because they are byte-identical to the current DR24 TCE and cumulative KOI tables. Uploading needs
+`SUPABASE_URL` and a service-role / secret key in the environment; the Supabase connector has no Storage upload tool.

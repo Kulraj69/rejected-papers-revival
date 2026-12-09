@@ -1,0 +1,107 @@
+win3 points 988 beta 1.122 sigma_ppm 475.6 moon_reach_d 4.37 epochs [0, 1]
+Pandora: compiling numerical code (first use after installation or an update can take a few minutes; the result is cached) ...
+win3 detect dlnz -2.0374928362668925 +- 0.9117560924201974 candidate False
+NestedSampler: planet model, 7 sampled coordinates (q1, q2, per_bary, a_bary, r_planet, b_bary, t0_bary_offset)
+  planet: evidence by importance sampling (planet_evidence='is')
+  importance sampling: lnZ -461.293 +- 0.019 (pilot run -461.239 +- 0.216), ESS 2743 of 50000, 1,619,133 calls, 9.9 s
+NestedSampler: moon model, 16 sampled coordinates (q1, q2, R_star, per_bary, a_bary, r_planet, b_bary, t0_bary_offset, M_planet, r_moon, Omega_moon, i_moon, M_moon, phi_c, delta, u_m)
+  fit: nsteps   64:   3 runs x 500 live: logZ -462.822 +- 0.351 (per-run sd 0.607, MAD-sd 0.240, quoted 0.133; mean lnZ -462.765, failed runs 0), split KS 0.270 (p10) | check nsteps 32: 5 runs, dlnZ +0.790 +- 0.495, KS arms 0.115 (p10), 49.5 s
+  fit: nsteps   64:   6 runs x 500 live: logZ -462.784 +- 0.344 (per-run sd 0.842, MAD-sd 0.833, quoted 0.094; mean lnZ -462.719, failed runs 0), split KS 0.246 (p5) | check nsteps 32: 9 runs, dlnZ +0.700 +- 0.456, KS arms 0.131 (p14), 100.4 s
+  fit: nsteps   64:  11 runs x 500 live: logZ -462.309 +- 0.257 (per-run sd 0.853, MAD-sd 1.267, quoted 0.070; mean lnZ -462.251, failed runs 0), split KS 0.225 (p14) | check nsteps 32: 13 runs, dlnZ +0.178 +- 0.347, KS arms 0.105 (p3), 130.4 s
+  fit: nsteps   64:  14 runs x 500 live: logZ -462.176 +- 0.211 (per-run sd 0.789, MAD-sd 0.720, quoted 0.062; mean lnZ -462.126, failed runs 0), split KS 0.168 (p14) | check nsteps 32: 17 runs, dlnZ +0.147 +- 0.282, KS arms 0.131 (p13), 175.2 s
+  fit: nsteps   64:  16 runs x 500 live: logZ -462.128 +- 0.188 (per-run sd 0.752, MAD-sd 0.598, quoted 0.058; mean lnZ -462.083, failed runs 0), split KS 0.204 (p14) | check nsteps 32: 18 runs, dlnZ +0.214 +- 0.280, KS arms 0.094 (p13), 180.3 s
+  fit: nsteps   64:  17 runs x 500 live: logZ -462.106 +- 0.178 (per-run sd 0.733, MAD-sd 0.520, quoted 0.056; mean lnZ -462.063, failed runs 0), split KS 0.169 (p14) | check nsteps 32: 19 runs, dlnZ +0.164 +- 0.267, KS arms 0.075 (p13), 188.7 s
+  fit: nsteps   64:  18 runs x 500 live: logZ -462.091 +- 0.168 (per-run sd 0.713, MAD-sd 0.483, quoted 0.055; mean lnZ -462.050, failed runs 0), split KS 0.156 (p14) | check nsteps 32: 20 runs, dlnZ +0.084 +- 0.262, KS arms 0.075 (p7), 202.3 s
+  fit: nsteps   64:  19 runs x 500 live: logZ -462.048 +- 0.164 (per-run sd 0.716, MAD-sd 0.520, quoted 0.053; mean lnZ -462.009, failed runs 0), split KS 0.133 (p14) | check nsteps 32: 21 runs, dlnZ +0.045 +- 0.252, KS arms 0.066 (p13), 208.9 s
+  fit: nsteps   64:  20 runs x 500 live: logZ -462.030 +- 0.157 (per-run sd 0.701, MAD-sd 0.483, quoted 0.052; mean lnZ -461.992, failed runs 0), split KS 0.133 (p14) | check nsteps 32: 22 runs, dlnZ +0.047 +- 0.241, KS arms 0.063 (p7), 213.2 s
+  fit: nsteps   64:  21 runs x 500 live: logZ -462.020 +- 0.149 (per-run sd 0.684, MAD-sd 0.446, quoted 0.050; mean lnZ -461.984, failed runs 0), split KS 0.112 (p14) | check nsteps 32: 23 runs, dlnZ +0.012 +- 0.231, KS arms 0.067 (p7), 231.2 s
+  fit: nsteps   64:  22 runs x 500 live: logZ -462.030 +- 0.143 (per-run sd 0.670, MAD-sd 0.483, quoted 0.049; mean lnZ -461.995, failed runs 0), split KS 0.107 (p14) | check nsteps 32: 24 runs, dlnZ -0.017 +- 0.225, KS arms 0.062 (p13), 240.7 s
+  fit: nsteps   64:  22 runs x 500 live: logZ -462.030 +- 0.143 (per-run sd 0.670, MAD-sd 0.483, quoted 0.049; mean lnZ -461.995, failed runs 0), split KS 0.107 (p14) | check nsteps 32: 25 runs, dlnZ +0.006 +- 0.221, KS arms 0.064 (p13), 252.1 s
+  fit: nsteps   64:  24 runs x 500 live: logZ -462.059 +- 0.132 (per-run sd 0.649, MAD-sd 0.605, quoted 0.047; mean lnZ -462.025, failed runs 0), split KS 0.095 (p14) | check nsteps 32: 26 runs, dlnZ +0.041 +- 0.209, KS arms 0.060 (p13), 258.3 s
+  fit: nsteps   64:  25 runs x 500 live: logZ -462.072 +- 0.128 (per-run sd 0.639, MAD-sd 0.626, quoted 0.046; mean lnZ -462.039, failed runs 0), split KS 0.096 (p10) | check nsteps 32: 27 runs, dlnZ +0.057 +- 0.201, KS arms 0.050 (p13), 266.1 s
+  fit: nsteps   64:  26 runs x 500 live: logZ -462.069 +- 0.123 (per-run sd 0.626, MAD-sd 0.605, quoted 0.045; mean lnZ -462.037, failed runs 0), split KS 0.103 (p10) | check nsteps 32: 28 runs, dlnZ +0.027 +- 0.196, KS arms 0.053 (p13), 276.0 s
+  fit: nsteps   64:  27 runs x 500 live: logZ -462.054 +- 0.119 (per-run sd 0.618, MAD-sd 0.585, quoted 0.045; mean lnZ -462.024, failed runs 0), split KS 0.092 (p10) | check nsteps 32: 29 runs, dlnZ +0.006 +- 0.189, KS arms 0.048 (p4), 286.7 s
+  fit: nsteps   64:  28 runs x 500 live: logZ -462.034 +- 0.116 (per-run sd 0.616, MAD-sd 0.528, quoted 0.044; mean lnZ -462.003, failed runs 0), split KS 0.102 (p13) | check nsteps 32: 30 runs, dlnZ -0.011 +- 0.184, KS arms 0.043 (p5), 295.6 s
+  fit: nsteps   64:  29 runs x 500 live: logZ -462.012 +- 0.114 (per-run sd 0.616, MAD-sd 0.530, quoted 0.043; mean lnZ -461.982, failed runs 0), split KS 0.108 (p13) | check nsteps 32: 31 runs, dlnZ +0.013 +- 0.185, KS arms 0.051 (p13), 303.1 s
+  fit: nsteps   64:  30 runs x 500 live: logZ -462.052 +- 0.117 (per-run sd 0.638, MAD-sd 0.586, quoted 0.042; mean lnZ -462.019, failed runs 0), split KS 0.114 (p13) | check nsteps 32: 32 runs, dlnZ +0.022 +- 0.185, KS arms 0.045 (p13), 316.7 s
+  fit: nsteps   64:  30 runs x 500 live: logZ -462.052 +- 0.117 (per-run sd 0.638, MAD-sd 0.586, quoted 0.042; mean lnZ -462.019, failed runs 0), split KS 0.114 (p13) | check nsteps 32: 34 runs, dlnZ +0.040 +- 0.180, KS arms 0.037 (p5), 328.6 s
+  fit: nsteps   64:  32 runs x 500 live: logZ -462.089 +- 0.117 (per-run sd 0.663, MAD-sd 0.605, quoted 0.041; mean lnZ -462.055, failed runs 0), split KS 0.128 (p13) | check nsteps 32: 34 runs, dlnZ +0.076 +- 0.181, KS arms 0.039 (p5), 337.0 s
+  fit: excess scatter that does not fall with nsteps -> n_live 500 -> 1000
+  fit: nsteps   64:   2 runs x 1000 live: logZ -462.136 +- 0.275 (per-run sd 0.388, MAD-sd 0.407, quoted 0.116; mean lnZ -462.130, failed runs 0), split KS 0.171 (p13) | check nsteps 32: 4 runs, dlnZ -0.506 +- 0.444, KS arms 0.131 (p10), 447.5 s
+  fit: nsteps   64:   6 runs x 1000 live: logZ -461.936 +- 0.291 (per-run sd 0.713, MAD-sd 0.647, quoted 0.067; mean lnZ -461.913, failed runs 0), split KS 0.111 (p10) | check nsteps 32: 9 runs, dlnZ -0.626 +- 0.362, KS arms 0.092 (p10), 516.9 s
+  fit: nsteps   64:   9 runs x 1000 live: logZ -461.951 +- 0.199 (per-run sd 0.598, MAD-sd 0.618, quoted 0.055; mean lnZ -461.934, failed runs 0), split KS 0.075 (p8) | check nsteps 32: 10 runs, dlnZ -0.603 +- 0.277, KS arms 0.102 (p10), 579.4 s
+  fit: nsteps   64:   9 runs x 1000 live: logZ -461.951 +- 0.199 (per-run sd 0.598, MAD-sd 0.618, quoted 0.055; mean lnZ -461.934, failed runs 0), split KS 0.075 (p8) | check nsteps 32: 12 runs, dlnZ -0.419 +- 0.295, KS arms 0.067 (p10), 627.7 s
+  fit: nsteps   64:   9 runs x 1000 live: logZ -461.951 +- 0.199 (per-run sd 0.598, MAD-sd 0.618, quoted 0.055; mean lnZ -461.934, failed runs 0), split KS 0.075 (p8) | check nsteps 32: 13 runs, dlnZ -0.380 +- 0.285, KS arms 0.069 (p10), 643.2 s
+  fit: nsteps   64:  12 runs x 1000 live: logZ -462.049 +- 0.174 (per-run sd 0.604, MAD-sd 0.724, quoted 0.047; mean lnZ -462.034, failed runs 0), split KS 0.074 (p8) | check nsteps 32: 13 runs, dlnZ -0.281 +- 0.268, KS arms 0.067 (p14), 646.4 s
+  fit: nsteps   64:  12 runs x 1000 live: logZ -462.049 +- 0.174 (per-run sd 0.604, MAD-sd 0.724, quoted 0.047; mean lnZ -462.034, failed runs 0), split KS 0.074 (p8) | check nsteps 32: 14 runs, dlnZ -0.281 +- 0.257, KS arms 0.066 (p14), 710.1 s
+  fit: nsteps   64:  13 runs x 1000 live: logZ -462.056 +- 0.160 (per-run sd 0.578, MAD-sd 0.766, quoted 0.045; mean lnZ -462.041, failed runs 0), split KS 0.077 (p8) | check nsteps 32: 14 runs, dlnZ -0.274 +- 0.247, KS arms 0.060 (p14), 713.1 s
+  fit: nsteps   64:  14 runs x 1000 live: logZ -462.014 +- 0.154 (per-run sd 0.577, MAD-sd 0.659, quoted 0.044; mean lnZ -462.000, failed runs 0), split KS 0.060 (p8) | check nsteps 32: 17 runs, dlnZ -0.250 +- 0.223, KS arms 0.065 (p14), 723.2 s
+  fit: nsteps   64:  16 runs x 1000 live: logZ -462.065 +- 0.142 (per-run sd 0.568, MAD-sd 0.702, quoted 0.041; mean lnZ -462.048, failed runs 0), split KS 0.053 (p8) | check nsteps 32: 17 runs, dlnZ -0.202 +- 0.214, KS arms 0.075 (p14), 775.2 s
+  fit: nsteps   64:  16 runs x 1000 live: logZ -462.065 +- 0.142 (per-run sd 0.568, MAD-sd 0.702, quoted 0.041; mean lnZ -462.048, failed runs 0), split KS 0.053 (p8) | check nsteps 32: 19 runs, dlnZ -0.176 +- 0.203, KS arms 0.071 (p14), 787.1 s
+  fit: nsteps   64:  16 runs x 1000 live: logZ -462.065 +- 0.142 (per-run sd 0.568, MAD-sd 0.702, quoted 0.041; mean lnZ -462.048, failed runs 0), split KS 0.053 (p8) | check nsteps 32: 19 runs, dlnZ -0.176 +- 0.203, KS arms 0.071 (p14), 788.1 s [final]
+{
+ "variant": "win3",
+ "detrend": {
+  "method": "biweight",
+  "mask": 1.0,
+  "window": 3.0
+ },
+ "accuracy": "medium",
+ "seed": 42,
+ "n_points": 988,
+ "beta": 1.1219197347960492,
+ "sigma_ppm": 475.6289847597912,
+ "moon_reach_d": 4.367976743188044,
+ "detect": {
+  "dlnz": -2.0374928362668925,
+  "dlnz_err": 0.9117560924201974,
+  "candidate": false,
+  "jackknife": {
+   "epochs": [
+    0,
+    1
+   ],
+   "dchi2_epochs": [
+    12.516589518727077,
+    7.92893264597308
+   ],
+   "dchi2": 20.445522164700158,
+   "top_epoch": 0,
+   "top_share": 0.6121922158748954,
+   "dchi2_without_top": 7.928932645973081,
+   "passed": false,
+   "jack_min": 18.0
+  },
+  "cpu_s": 12.5
+ },
+ "fit_wall_s": 799.7,
+ "logz_moon": -462.06433830384134,
+ "logzerr_moon": 0.14210794344158295,
+ "logz_planet": -461.2932163209323,
+ "logzerr_planet": 0.018562339611770923,
+ "dlogz": -0.771121982909051,
+ "dlogzerr": 0.14331513542211394,
+ "two_lnB": -1.542243965818102,
+ "checks_passed_moon": true,
+ "checks_passed_planet": true,
+ "full_jackknife": {
+  "epochs": [
+   0,
+   1
+  ],
+  "dchi2_epochs": [
+   13.420135432317766,
+   16.85660899318676
+  ],
+  "dchi2": 30.276744425504525,
+  "top_epoch": 1,
+  "top_share": 0.5567510415349376,
+  "dchi2_without_top": 13.420135432317764,
+  "passed": false,
+  "jack_min": 18.0
+ },
+ "chi2_per_n_moon": [
+  0.8599000428232358,
+  988.0
+ ]
+}

@@ -1,0 +1,77 @@
+win6 points 988 beta 1.409 sigma_ppm 497.4 moon_reach_d 4.37 epochs [0, 1]
+Pandora: compiling numerical code (first use after installation or an update can take a few minutes; the result is cached) ...
+win6 detect dlnz -2.281161345525618 +- 0.8687868623528057 candidate False
+NestedSampler: planet model, 7 sampled coordinates (q1, q2, per_bary, a_bary, r_planet, b_bary, t0_bary_offset)
+  planet: evidence by importance sampling (planet_evidence='is')
+  importance sampling: lnZ -280.521 +- 0.019 (pilot run -280.359 +- 0.206), ESS 2659 of 50000, 1,533,482 calls, 9.8 s
+NestedSampler: moon model, 16 sampled coordinates (q1, q2, R_star, per_bary, a_bary, r_planet, b_bary, t0_bary_offset, M_planet, r_moon, Omega_moon, i_moon, M_moon, phi_c, delta, u_m)
+  fit: nsteps   64:   3 runs x 500 live: logZ -283.255 +- 0.192 (per-run sd 0.332, MAD-sd 0.263, quoted 0.116; mean lnZ -283.252, failed runs 0), split KS 0.153 (p13) | check nsteps 32: 4 runs, dlnZ -0.038 +- 0.262, KS arms 0.101 (p1), 45.1 s
+  fit: nsteps   64:   7 runs x 500 live: logZ -283.280 +- 0.082 (per-run sd 0.216, MAD-sd 0.227, quoted 0.076; mean lnZ -283.274, failed runs 0), split KS 0.112 (p6) | check nsteps 32: 9 runs, dlnZ +0.119 +- 0.126, KS arms 0.083 (p8), 85.4 s
+  fit: nsteps   64:   9 runs x 500 live: logZ -283.305 +- 0.066 (per-run sd 0.198, MAD-sd 0.178, quoted 0.067; mean lnZ -283.300, failed runs 0), split KS 0.073 (p6) | check nsteps 32: 9 runs, dlnZ +0.145 +- 0.116, KS arms 0.065 (p8), 88.0 s
+  fit: nsteps   64:   9 runs x 500 live: logZ -283.305 +- 0.066 (per-run sd 0.198, MAD-sd 0.178, quoted 0.067; mean lnZ -283.300, failed runs 0), split KS 0.073 (p6) | check nsteps 32: 9 runs, dlnZ +0.145 +- 0.116, KS arms 0.065 (p8), 88.9 s [final]
+{
+ "variant": "win6",
+ "detrend": {
+  "method": "biweight",
+  "mask": 1.5,
+  "window": 6.0
+ },
+ "accuracy": "medium",
+ "seed": 42,
+ "n_points": 988,
+ "beta": 1.4088869649852422,
+ "sigma_ppm": 497.4415844955569,
+ "moon_reach_d": 4.367976743188044,
+ "detect": {
+  "dlnz": -2.281161345525618,
+  "dlnz_err": 0.8687868623528057,
+  "candidate": false,
+  "jackknife": {
+   "epochs": [
+    0,
+    1
+   ],
+   "dchi2_epochs": [
+    5.072888758810641,
+    8.69861091591281
+   ],
+   "dchi2": 13.77149967472345,
+   "top_epoch": 1,
+   "top_share": 0.6316386102726673,
+   "dchi2_without_top": 5.07288875881064,
+   "passed": false,
+   "jack_min": 18.0
+  },
+  "cpu_s": 12.3
+ },
+ "fit_wall_s": 99.1,
+ "logz_moon": -283.30196139432985,
+ "logzerr_moon": 0.06589252721951418,
+ "logz_planet": -280.5213615320864,
+ "logzerr_planet": 0.01886900273339265,
+ "dlogz": -2.7805998622434345,
+ "dlogzerr": 0.06854096882542,
+ "two_lnB": -5.561199724486869,
+ "checks_passed_moon": true,
+ "checks_passed_planet": true,
+ "full_jackknife": {
+  "epochs": [
+   0,
+   1
+  ],
+  "dchi2_epochs": [
+   7.115695227931609,
+   5.5100742788257655
+  ],
+  "dchi2": 12.625769506757376,
+  "top_epoch": 0,
+  "top_share": 0.5635850729037349,
+  "dchi2_without_top": 5.510074278825766,
+  "passed": false,
+  "jack_min": 18.0
+ },
+ "chi2_per_n_moon": [
+  0.5146598936513721,
+  988.0
+ ]
+}

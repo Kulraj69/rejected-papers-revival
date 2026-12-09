@@ -1,0 +1,82 @@
+default points 988 beta 1.182 sigma_ppm 484.0 moon_reach_d 4.37 epochs [0, 1]
+Pandora: compiling numerical code (first use after installation or an update can take a few minutes; the result is cached) ...
+default detect dlnz -1.8638653382922712 +- 0.8680633791938791 candidate False
+NestedSampler: planet model, 7 sampled coordinates (q1, q2, per_bary, a_bary, r_planet, b_bary, t0_bary_offset)
+  planet: evidence by importance sampling (planet_evidence='is')
+  importance sampling: lnZ -403.717 +- 0.016 (pilot run -403.729 +- 0.214), ESS 3468 of 50000, 1,600,991 calls, 10.5 s
+NestedSampler: moon model, 16 sampled coordinates (q1, q2, R_star, per_bary, a_bary, r_planet, b_bary, t0_bary_offset, M_planet, r_moon, Omega_moon, i_moon, M_moon, phi_c, delta, u_m)
+  fit: nsteps   64:   4 runs x 500 live: logZ -405.997 +- 0.193 (per-run sd 0.385, MAD-sd 0.323, quoted 0.107; mean lnZ -405.983, failed runs 0), split KS 0.229 (p14) | check nsteps 32: 6 runs, dlnZ -0.342 +- 0.296, KS arms 0.127 (p7), 45.0 s
+  fit: nsteps   64:   8 runs x 500 live: logZ -406.030 +- 0.114 (per-run sd 0.324, MAD-sd 0.358, quoted 0.076; mean lnZ -406.011, failed runs 0), split KS 0.126 (p14) | check nsteps 32: 10 runs, dlnZ -0.189 +- 0.183, KS arms 0.118 (p14), 80.7 s
+  fit: nsteps   64:   9 runs x 500 live: logZ -406.050 +- 0.103 (per-run sd 0.310, MAD-sd 0.234, quoted 0.071; mean lnZ -406.032, failed runs 0), split KS 0.130 (p14) | check nsteps 32: 11 runs, dlnZ -0.157 +- 0.166, KS arms 0.115 (p14), 83.9 s
+  fit: nsteps   64:  10 runs x 500 live: logZ -406.046 +- 0.092 (per-run sd 0.292, MAD-sd 0.323, quoted 0.068; mean lnZ -406.030, failed runs 0), split KS 0.108 (p14) | check nsteps 32: 12 runs, dlnZ -0.142 +- 0.151, KS arms 0.102 (p14), 94.0 s
+  fit: nsteps   64:  11 runs x 500 live: logZ -406.020 +- 0.087 (per-run sd 0.289, MAD-sd 0.323, quoted 0.065; mean lnZ -406.005, failed runs 0), split KS 0.116 (p14) | check nsteps 32: 13 runs, dlnZ -0.170 +- 0.140, KS arms 0.079 (p14), 99.3 s
+  fit: nsteps   64:  12 runs x 500 live: logZ -406.082 +- 0.098 (per-run sd 0.338, MAD-sd 0.358, quoted 0.062; mean lnZ -406.062, failed runs 0), split KS 0.088 (p14) | check nsteps 32: 14 runs, dlnZ -0.091 +- 0.143, KS arms 0.074 (p14), 105.1 s
+  fit: nsteps   64:  13 runs x 500 live: logZ -406.085 +- 0.090 (per-run sd 0.324, MAD-sd 0.345, quoted 0.059; mean lnZ -406.066, failed runs 0), split KS 0.086 (p14) | check nsteps 32: 15 runs, dlnZ -0.068 +- 0.134, KS arms 0.067 (p3), 119.0 s
+  fit: nsteps   64:  14 runs x 500 live: logZ -406.073 +- 0.084 (per-run sd 0.315, MAD-sd 0.270, quoted 0.057; mean lnZ -406.054, failed runs 0), split KS 0.079 (p14) | check nsteps 32: 16 runs, dlnZ -0.126 +- 0.133, KS arms 0.066 (p3), 125.8 s
+  fit: nsteps   64:  14 runs x 500 live: logZ -406.073 +- 0.084 (per-run sd 0.315, MAD-sd 0.270, quoted 0.057; mean lnZ -406.054, failed runs 0), split KS 0.079 (p14) | check nsteps 32: 16 runs, dlnZ -0.126 +- 0.133, KS arms 0.066 (p3), 126.6 s [final]
+{
+ "variant": "default",
+ "detrend": {
+  "method": "biweight",
+  "mask": 1.0,
+  "window": 4.0
+ },
+ "accuracy": "medium",
+ "seed": 42,
+ "n_points": 988,
+ "beta": 1.1824432364199247,
+ "sigma_ppm": 484.00549513455513,
+ "moon_reach_d": 4.367976743188044,
+ "detect": {
+  "dlnz": -1.8638653382922712,
+  "dlnz_err": 0.8680633791938791,
+  "candidate": false,
+  "jackknife": {
+   "epochs": [
+    0,
+    1
+   ],
+   "dchi2_epochs": [
+    10.93100281231641,
+    0.8232494712761467
+   ],
+   "dchi2": 11.754252283592557,
+   "top_epoch": 0,
+   "top_share": 0.9299615618744802,
+   "dchi2_without_top": 0.8232494712761476,
+   "passed": false,
+   "jack_min": 18.0
+  },
+  "cpu_s": 13.2
+ },
+ "fit_wall_s": 137.8,
+ "logz_moon": -406.0707958376123,
+ "logzerr_moon": 0.08410763088741313,
+ "logz_planet": -403.71749688947074,
+ "logzerr_planet": 0.01638029073832602,
+ "dlogz": -2.353298948141571,
+ "dlogzerr": 0.08568784918624939,
+ "two_lnB": -4.706597896283142,
+ "checks_passed_moon": true,
+ "checks_passed_planet": true,
+ "full_jackknife": {
+  "epochs": [
+   0,
+   1
+  ],
+  "dchi2_epochs": [
+   10.160243779845889,
+   11.608407687879716
+  ],
+  "dchi2": 21.768651467725604,
+  "top_epoch": 1,
+  "top_share": 0.5332626003540203,
+  "dchi2_without_top": 10.160243779845889,
+  "passed": false,
+  "jack_min": 18.0
+ },
+ "chi2_per_n_moon": [
+  0.7522230293400388,
+  988.0
+ ]
+}

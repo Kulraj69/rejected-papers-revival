@@ -1,0 +1,29 @@
+cosine points 988 beta 1.09 sigma_ppm 479.3 moon_reach_d 4.37 epochs [0, 1]
+Pandora: compiling numerical code (first use after installation or an update can take a few minutes; the result is cached) ...
+cosine detect dlnz -3.2227447697111984 +- 0.9044288656446829 candidate False
+NestedSampler: planet model, 7 sampled coordinates (q1, q2, per_bary, a_bary, r_planet, b_bary, t0_bary_offset)
+  planet: evidence by importance sampling (planet_evidence='is')
+  importance sampling: lnZ -480.458 +- 0.022 (pilot run -480.444 +- 0.216), ESS 1986 of 50000, 1,623,755 calls, 9.8 s
+NestedSampler: moon model, 16 sampled coordinates (q1, q2, R_star, per_bary, a_bary, r_planet, b_bary, t0_bary_offset, M_planet, r_moon, Omega_moon, i_moon, M_moon, phi_c, delta, u_m)
+  fit: nsteps   64:   2 runs x 500 live: logZ -482.448 +- 0.440 (per-run sd 0.622, MAD-sd 0.652, quoted 0.160; mean lnZ -482.442, failed runs 0), split KS 0.234 (p3) | check nsteps 32: 5 runs, dlnZ +0.298 +- 0.553, KS arms 0.144 (p8), 58.2 s
+  fit: nsteps   64:   7 runs x 500 live: logZ -481.890 +- 0.259 (per-run sd 0.686, MAD-sd 0.319, quoted 0.086; mean lnZ -481.850, failed runs 0), split KS 0.305 (p13) | check nsteps 32: 9 runs, dlnZ -0.222 +- 0.336, KS arms 0.190 (p14), 113.6 s
+  fit: nsteps   64:  11 runs x 500 live: logZ -481.847 +- 0.203 (per-run sd 0.675, MAD-sd 0.361, quoted 0.068; mean lnZ -481.798, failed runs 0), split KS 0.170 (p13) | check nsteps 32: 13 runs, dlnZ -0.303 +- 0.273, KS arms 0.174 (p14), 149.5 s
+  fit: nsteps   64:  12 runs x 500 live: logZ -481.790 +- 0.194 (per-run sd 0.672, MAD-sd 0.599, quoted 0.066; mean lnZ -481.742, failed runs 0), split KS 0.178 (p13) | check nsteps 32: 14 runs, dlnZ -0.352 +- 0.257, KS arms 0.175 (p14), 155.8 s
+  fit: nsteps   64:  13 runs x 500 live: logZ -481.740 +- 0.186 (per-run sd 0.671, MAD-sd 0.837, quoted 0.063; mean lnZ -481.689, failed runs 0), split KS 0.141 (p13) | check nsteps 32: 15 runs, dlnZ -0.382 +- 0.244, KS arms 0.220 (p14), 165.7 s
+  fit: nsteps   64:  14 runs x 500 live: logZ -481.740 +- 0.172 (per-run sd 0.645, MAD-sd 0.646, quoted 0.061; mean lnZ -481.692, failed runs 0), split KS 0.146 (p3) | check nsteps 32: 16 runs, dlnZ -0.335 +- 0.232, KS arms 0.215 (p14), 173.7 s
+  fit: KS between the arms
+  fit: nsteps 64 vs 32 disagree -> nsteps 128
+  fit: nsteps  128:   2 runs x 500 live: logZ -482.189 +- 0.735 (per-run sd 1.040, MAD-sd 1.090, quoted 0.159; mean lnZ -482.170, failed runs 0), split KS 0.268 (p10) | check nsteps 64: 19 runs, dlnZ +0.351 +- 0.749, KS arms 0.191 (p14), 259.8 s
+  fit: nsteps  128:   8 runs x 500 live: logZ -482.246 +- 0.174 (per-run sd 0.492, MAD-sd 0.560, quoted 0.080; mean lnZ -482.227, failed runs 0), split KS 0.087 (p10) | check nsteps 64: 19 runs, dlnZ +0.408 +- 0.226, KS arms 0.187 (p14), 295.7 s
+  fit: nsteps  128:   9 runs x 500 live: logZ -482.205 +- 0.159 (per-run sd 0.476, MAD-sd 0.471, quoted 0.075; mean lnZ -482.186, failed runs 0), split KS 0.089 (p10) | check nsteps 64: 19 runs, dlnZ +0.367 +- 0.214, KS arms 0.170 (p14), 341.0 s
+  fit: nsteps  128:  12 runs x 500 live: logZ -482.167 +- 0.168 (per-run sd 0.583, MAD-sd 0.670, quoted 0.065; mean lnZ -482.141, failed runs 0), split KS 0.090 (p10) | check nsteps 64: 19 runs, dlnZ +0.322 +- 0.221, KS arms 0.181 (p14), 352.4 s
+  fit: nsteps  128:  14 runs x 500 live: logZ -482.201 +- 0.152 (per-run sd 0.570, MAD-sd 0.670, quoted 0.061; mean lnZ -482.178, failed runs 0), split KS 0.080 (p10) | check nsteps 64: 19 runs, dlnZ +0.359 +- 0.210, KS arms 0.171 (p14), 357.8 s
+  fit: KS between the arms
+  fit: nsteps 128 vs 64 disagree -> nsteps 256
+  fit: nsteps  256:   2 runs x 500 live: logZ -482.263 +- 0.015 (per-run sd 0.022, MAD-sd 0.023, quoted 0.160; mean lnZ -482.254, failed runs 0), split KS 0.149 (p10) | check nsteps 128: 21 runs, dlnZ +0.181 +- 0.116, KS arms 0.113 (p13), 579.0 s
+  fit: nsteps  256:   8 runs x 500 live: logZ -481.941 +- 0.196 (per-run sd 0.554, MAD-sd 0.371, quoted 0.081; mean lnZ -481.906, failed runs 0), split KS 0.094 (p4) | check nsteps 128: 21 runs, dlnZ -0.167 +- 0.227, KS arms 0.138 (p10), 690.8 s
+  fit: nsteps  256:  10 runs x 500 live: logZ -481.991 +- 0.160 (per-run sd 0.505, MAD-sd 0.333, quoted 0.072; mean lnZ -481.961, failed runs 0), split KS 0.106 (p10) | check nsteps 128: 21 runs, dlnZ -0.112 +- 0.197, KS arms 0.132 (p10), 844.3 s
+  fit: nsteps  256:  12 runs x 500 live: logZ -481.932 +- 0.144 (per-run sd 0.498, MAD-sd 0.359, quoted 0.066; mean lnZ -481.904, failed runs 0), split KS 0.062 (p10) | check nsteps 128: 21 runs, dlnZ -0.169 +- 0.184, KS arms 0.150 (p10), 924.6 s
+  fit: KS between the arms
+  fit: nsteps 256 vs 128 disagree -> nsteps 512
+  fit: nsteps  512:   2 runs x 500 live: logZ -481.788 +- 0.004 (per-run sd 0.006, MAD-sd 0.006, quoted 0.162; mean lnZ -481.787, failed runs 0), split KS 0.251 (p10) | check nsteps 256: 20 runs, dlnZ -0.154 +- 0.102, KS arms 0.076 (p10), 1317.9 s

@@ -1,0 +1,98 @@
+{
+ "paper": {
+  "early_slope_pct_yr": 0.341,
+  "early_slope_err": 0.041,
+  "fast_drop_pct": "~2.5 over ~200 d from ~1100",
+  "total_pct": "~3",
+  "dasch_rate_pct_yr": 0.152,
+  "n_comparison": 193
+ },
+ "n_ffi": 53,
+ "n_epochs": 46,
+ "n_comparison_stars": {
+  "0": 20,
+  "1": 21,
+  "2": 18,
+  "3": 22
+ },
+ "early_slope_pct_yr": 0.42626536388139546,
+ "early_slope_err": 0.10316005961021082,
+ "early_rms_pct": 0.43374263415455794,
+ "early_vs_dasch_sigma": 2.6408321570352222,
+ "piecewise": {
+  "knots": [
+   1150.0,
+   1280.0
+  ],
+  "slopes_pct_yr": [
+   0.3897971500005043,
+   6.236408600984055,
+   -0.2170614605274173
+  ],
+  "fast_drop_pct": 2.195212974697436,
+  "total_change_pct": 3.1109148573256196,
+  "rms_pct": 0.38958018342991885
+ },
+ "target_per_season": [
+  {
+   "season": 0,
+   "slope_pct_yr": 0.6820895996109687,
+   "drop_pct": 2.7300228691397477,
+   "drop_sigma": 4.981737543481542
+  },
+  {
+   "season": 1,
+   "slope_pct_yr": 0.19356217714571894,
+   "drop_pct": 2.690106523558633,
+   "drop_sigma": 21.61698576102807
+  },
+  {
+   "season": 2,
+   "slope_pct_yr": 0.28357140494096256,
+   "drop_pct": 2.7379553937329715,
+   "drop_sigma": 10.792477913824786
+  },
+  {
+   "season": 3,
+   "slope_pct_yr": 0.43064905514001794,
+   "drop_pct": 3.1831074070972076,
+   "drop_sigma": 4.788557362582685
+  }
+ ],
+ "comparison": {
+  "n": 81,
+  "slope_median": 0.03872832433775396,
+  "slope_sd": 0.39276108730722953,
+  "n_slope_ge_target": 11,
+  "n_drop": 81,
+  "drop_median": 0.1031271698206826,
+  "drop_sd": 0.7710419513785204,
+  "n_drop_ge_2pct": 2,
+  "max_drop": 3.718420719723281,
+  "drops_ge_2pct_sigma": [
+   2.544757941545295,
+   1.849386449414157
+  ],
+  "n_drop_sigma_ge_target_min": 3,
+  "max_drop_sigma": 9.079422467595728
+ },
+ "extensions": {
+  "aperture_7px": {
+   "early_slope": 0.5459415635626922,
+   "early_slope_err": 0.17026256141327814,
+   "total_change_pct": 3.134165858525617
+  },
+  "aperture_11px": {
+   "early_slope": 0.39698936934847534,
+   "early_slope_err": 0.07507102312861734,
+   "total_change_pct": 2.960810915166545
+  },
+  "excluding_ffis_in_dips": {
+   "n_flagged": 0,
+   "flagged_t": [],
+   "early_slope": 0.42626536388139546,
+   "early_slope_err": 0.10316005961021082
+  }
+ },
+ "runtime_s": 5.6
+}

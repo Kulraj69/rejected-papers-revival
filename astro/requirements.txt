@@ -1,0 +1,10 @@
+# Tested with Python 3.13 on CPU (8 cores, 15 GB RAM). setuptools is needed by batman on 3.12+.
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+astropy==8.0.3
+lightkurve==2.6.0
+batman-package==2.5.3
+setuptools==84.2.1

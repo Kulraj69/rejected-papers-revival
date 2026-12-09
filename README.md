@@ -19,6 +19,15 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 | 8 | An Analysis of Feature Regularization for Low-shot Learning | rejected ICLR 2017 | **REPLICATES (benefit), explanation NUANCE** | MNIST base 0-4 -> novel 5-9 nearest-class-mean episodes (50 eps, 3 seeds): feature-norm penalty 1-shot 0.465-0.496 vs 0.436-0.456 baseline, 5-shot 0.647-0.683 vs 0.600-0.632. The transfer benefit replicates. But the paper's "centering effect" explanation does not hold at this scale: the norm penalty raises the within/between-class variance ratio (less centered, 272 -> 311) yet transfers best, while an explicit center penalty (more centered, 214) helps less |
 | 9 | Low-rank passthrough neural networks | rejected ICLR 2017 | **REPLICATES (simplified)** | 20-block residual MLP (width 64, MNIST 8k/1k, Adam, 3 seeds): full-rank blocks 0.914 mean acc (81,920 block params) vs rank-8 factorized 0.901 (20,480, 4.0x fewer) vs rank-8+diagonal 0.904 (21,760). State size decouples from parameter count at ~1 accuracy point, matching the paper's claim at small scale |
 
+## Astrophysics section (new, Dec 9, 2026)
+Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler light curves from MAST), CPU only. Details, figures and exact commands: `astro/README.md`. Why these papers: `astro/DECISIONS.md`.
+
+| # | Paper | Result |
+|---|-------|--------|
+| A1 | Kepler autovetter random forest (McCauliff et al. 2015) | **REPLICATES** planet-vs-rest error (2.94-2.99% vs 2.81%); 3-class error does not (11.4% vs 5.85%); a logistic regression gets 3.71% |
+| A2 | "Peas in a pod" is detection bias (Zhu 2020) | **Number replicates, conclusion does not**: S/N-resampling null r = 0.47 vs observed 0.60, 4.7 sd gap; partial r = 0.36 after controlling for detection limits |
+| A3 | Kepler-1708 b-i and Kepler-1625 b-i exomoon signals (Kipping et al.), simplified test | 1708: 410 ppm dip, injection FPP 3.9% (claimed 1.0%). 1625: Kepler-only FPP 20%, and very sensitive to the search window |
+
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
 - Every run is fixed-seed and self-contained; each script writes its own `*_results.json`.
@@ -34,5 +43,6 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 - `disent_repro.py` - row 6
 - `featreg_repro.py` - row 8
 - `lrpt_repro.py` - row 9
+- `astro/` - rows A1-A3 (own README, requirements and data fetch scripts)
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

@@ -96,3 +96,9 @@ drift slightly on a fresh download. Results here are from the Dec 9, 2026 downlo
 - Flare-rate saturation with rotation from Kepler/TESS light curves.
 - A4 upgrade: injection-recovery completeness for the low-mass sample, to test whether detection bias can flip the slope sign.
 - A6 upgrade: Kepler-1708 with Kipping's own priors and detrendings, high accuracy, and an injection set of planet-only fits through the full Bayesian pipeline.
+
+## Data store
+Raw downloads, derived files and fit outputs are kept outside this public repo in `/workspace/astro-data/` (see
+`datastore/README.md` and `datastore/MANIFEST.csv`: source, query, date, size, rows, checksum, which experiment uses it).
+`datastore/scripts/fetch_all.py` re-pulls the NASA Exoplanet Archive tables (pscomppars, ps, cumulative KOI, DR25 KOI/TCE/stellar, TOI, K2, names)
+and the Gaia DR3 crossmatch of Kepler KOI hosts, and rebuilds the manifest. It is idempotent: existing files are skipped unless `--refresh`.

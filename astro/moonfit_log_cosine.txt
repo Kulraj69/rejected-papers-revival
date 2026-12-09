@@ -21,4 +21,11 @@ NestedSampler: moon model, 16 sampled coordinates (q1, q2, R_star, per_bary, a_b
   fit: KS between the arms
   fit: nsteps 128 vs 64 disagree -> nsteps 256
   fit: nsteps  256:   2 runs x 500 live: logZ -482.263 +- 0.015 (per-run sd 0.022, MAD-sd 0.023, quoted 0.160; mean lnZ -482.254, failed runs 0), split KS 0.149 (p10) | check nsteps 128: 21 runs, dlnZ +0.181 +- 0.116, KS arms 0.113 (p13), 524.6 s
-  fit: nsteps  256:   8 runs x 500 live: logZ -481.941 +- 0.196 (per-run sd 0.554, MAD-sd 0.371, quoted 0.081; mean lnZ -481.906, failed runs 0), split KS 0.094 (p4) | check nsteps 128: 21 runs, dlnZ -0.167 +- 0.227, KS arms 0.138 (p10), 61
+  fit: nsteps  256:   8 runs x 500 live: logZ -481.941 +- 0.196 (per-run sd 0.554, MAD-sd 0.371, quoted 0.081; mean lnZ -481.906, failed runs 0), split KS 0.094 (p4) | check nsteps 128: 21 runs, dlnZ -0.167 +- 0.227, KS arms 0.138 (p10), 613.8 s
+  fit: nsteps  256:  10 runs x 500 live: logZ -481.991 +- 0.160 (per-run sd 0.505, MAD-sd 0.333, quoted 0.072; mean lnZ -481.961, failed runs 0), split KS 0.106 (p10) | check nsteps 128: 21 runs, dlnZ -0.112 +- 0.197, KS arms 0.132 (p10), 719.4 s
+  fit: nsteps  256:  12 runs x 500 live: logZ -481.932 +- 0.144 (per-run sd 0.498, MAD-sd 0.359, quoted 0.066; mean lnZ -481.904, failed runs 0), split KS 0.062 (p10) | check nsteps 128: 21 runs, dlnZ -0.169 +- 0.184, KS arms 0.150 (p10), 782.0 s
+  fit: KS between the arms
+  fit: nsteps 256 vs 128 disagree -> nsteps 512
+  fit: nsteps  512:   2 runs x 500 live: logZ -481.788 +- 0.004 (per-run sd 0.006, MAD-sd 0.006, quoted 0.162; mean lnZ -481.787, failed runs 0), split KS 0.251 (p10) | check nsteps 256: 20 runs, dlnZ -0.154 +- 0.102, KS arms 0.076 (p10), 1163.4 s
+  fit: nsteps  512:   8 runs x 500 live: logZ -482.066 +- 0.094 (per-run sd 0.266, MAD-sd 0.258, quoted 0.081; mean lnZ -482.056, failed runs 0), split KS 0.119 (p10) | check nsteps 256: 20 runs, dlnZ +0.115 +- 0.139, KS arms 0.035 (p13), 1331.1 s
+exit 124 wall 2491s

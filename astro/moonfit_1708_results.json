@@ -1,0 +1,88 @@
+{
+ "published": {
+  "kipping2022_two_lnB": 4.95,
+  "heller_hippke2024_two_lnB_range": [
+   -4,
+   2.8
+  ],
+  "kipping2024_lnB_multinest": 2.5,
+  "kipping2024_lnB_savage_dickey": 3.1,
+  "claimed_moon_radius_Re": 2.6
+ },
+ "variants": {
+  "default": {
+   "two_lnB": -4.706597896283142,
+   "dlogz": -2.353298948141571,
+   "dlogzerr": 0.08568784918624939,
+   "detect_dlnz": -1.8638653382922712,
+   "beta": 1.1824432364199247,
+   "sigma_ppm": 484.00549513455513,
+   "jackknife_dchi2_epochs": [
+    10.160243779845889,
+    11.608407687879716
+   ],
+   "jackknife_passed": false,
+   "fit_wall_s": 137.8,
+   "r_moon_Re": 2.8961249772043938
+  },
+  "win3": {
+   "two_lnB": -1.542243965818102,
+   "dlogz": -0.771121982909051,
+   "dlogzerr": 0.14331513542211394,
+   "detect_dlnz": -2.0374928362668925,
+   "beta": 1.1219197347960492,
+   "sigma_ppm": 475.6289847597912,
+   "jackknife_dchi2_epochs": [
+    13.420135432317766,
+    16.85660899318676
+   ],
+   "jackknife_passed": false,
+   "fit_wall_s": 799.7,
+   "r_moon_Re": 2.9310348543867537
+  },
+  "win6": {
+   "two_lnB": -5.561199724486869,
+   "dlogz": -2.7805998622434345,
+   "dlogzerr": 0.06854096882542,
+   "detect_dlnz": -2.281161345525618,
+   "beta": 1.4088869649852422,
+   "sigma_ppm": 497.4415844955569,
+   "jackknife_dchi2_epochs": [
+    7.115695227931609,
+    5.5100742788257655
+   ],
+   "jackknife_passed": false,
+   "fit_wall_s": 99.1,
+   "r_moon_Re": 3.4019056234161753
+  },
+  "nobeta": {
+   "two_lnB": -1.6166658968322736,
+   "dlogz": -0.8083329484161368,
+   "dlogzerr": 0.10753949510840613,
+   "detect_dlnz": 2.0534123772290513,
+   "beta": 1.1824432364199247,
+   "sigma_ppm": 484.00549513455513,
+   "jackknife_dchi2_epochs": [
+    12.590198549012264,
+    19.651109417788817
+   ],
+   "jackknife_passed": false,
+   "fit_wall_s": 496.5,
+   "r_moon_Re": 2.823848653744023
+  }
+ },
+ "capped": {
+  "cosine": {
+   "status": "capped at 1500 s wall, not converged",
+   "logz_planet": -480.458,
+   "logz_moon_range": [
+    -482.25,
+    -481.69
+   ],
+   "two_lnB_range": [
+    -3.5839999999999463,
+    -2.463999999999942
+   ]
+  }
+ }
+}

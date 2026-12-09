@@ -27,6 +27,9 @@ Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler l
 | A1 | Kepler autovetter random forest (McCauliff et al. 2015) | **REPLICATES** planet-vs-rest error (2.94-2.99% vs 2.81%); 3-class error does not (11.4% vs 5.85%); a logistic regression gets 3.71% |
 | A2 | "Peas in a pod" is detection bias (Zhu 2020) | **Number replicates, conclusion does not**: S/N-resampling null r = 0.47 vs observed 0.60, 4.7 sd gap; partial r = 0.36 after controlling for detection limits |
 | A3 | Kepler-1708 b-i and Kepler-1625 b-i exomoon signals (Kipping et al.), simplified test | 1708: 410 ppm dip, injection FPP 3.9% (claimed 1.0%). 1625: Kepler-only FPP 20%, and very sensitive to the search window |
+| A4 | Radius valley slope around low-mass stars (Cloutier & Menou 2020) | **NULL** on sign: low-mass slope in period -0.19 +- 0.05 (mixture) and -0.16 +- 0.09 (gap) vs claimed +0.058 +- 0.022, same sign as FGK (control -0.15 / -0.10 vs published -0.11). Valley centre 1.52 vs claimed 1.54 R_earth replicates |
+| A5 | KIC 8462852 faded through the Kepler mission (Montet & Simon 2016), Kepler FFIs | **REPLICATES**: 0.43 +- 0.10 %/yr before BKJD 1100 (claimed 0.341 +- 0.041), 2.2% fast drop, 3.1% total, seen in all 4 orientations; no comparison star has a significant 2%+ drop |
+| A6 | Kepler-1708 b-i full photodynamical fit (Pandora, CPU) | **NULL**: 2 ln B = -5.6 to -1.5 over 4 detrendings (a 5th, cosine, capped at 25 min unconverged, -3.6 to -2.5) vs Kipping's +4.95; inside or below Heller & Hippke's -4 to +2.8. Best moon fit is still ~3 R_earth with chi^2 gain ~22 over 2 transits |
 
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
@@ -43,6 +46,6 @@ Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler l
 - `disent_repro.py` - row 6
 - `featreg_repro.py` - row 8
 - `lrpt_repro.py` - row 9
-- `astro/` - rows A1-A3 (own README, requirements and data fetch scripts)
+- `astro/` - rows A1-A6 (own README, requirements and data fetch scripts)
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

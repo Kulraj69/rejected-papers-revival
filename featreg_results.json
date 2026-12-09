@@ -1,1 +1,79 @@
-
+{
+ "none": {
+  "one_shot_acc": [
+   0.436,
+   0.4563,
+   0.445
+  ],
+  "five_shot_acc": [
+   0.6002,
+   0.6315,
+   0.6277
+  ],
+  "within_between_var_ratio": [
+   271.732,
+   262.502,
+   270.21
+  ],
+  "mean_feature_sqnorm": [
+   73.58,
+   67.64,
+   76.04
+  ]
+ },
+ "norm": {
+  "one_shot_acc": [
+   0.4654,
+   0.4787,
+   0.496
+  ],
+  "five_shot_acc": [
+   0.647,
+   0.6626,
+   0.683
+  ],
+  "within_between_var_ratio": [
+   311.871,
+   291.381,
+   299.132
+  ],
+  "mean_feature_sqnorm": [
+   15.37,
+   14.92,
+   15.86
+  ]
+ },
+ "center": {
+  "one_shot_acc": [
+   0.4563,
+   0.4643,
+   0.4653
+  ],
+  "five_shot_acc": [
+   0.6179,
+   0.6283,
+   0.6403
+  ],
+  "within_between_var_ratio": [
+   214.162,
+   202.295,
+   213.278
+  ],
+  "mean_feature_sqnorm": [
+   35.4,
+   34.44,
+   35.74
+  ]
+ },
+ "meta": {
+  "paper": "An Analysis of Feature Regularization for Low-shot Learning (rejected ICLR 2017)",
+  "setup": "MLP 784-128-64 embed, MNIST base 0-4 train (12k), novel 5-9 nearest-class-mean episodes (50 eps, test 25/class)",
+  "lam": 0.001,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "runtime_s": 17.0
+ }
+}

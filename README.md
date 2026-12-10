@@ -2,7 +2,7 @@
 
 Independent replications of under-cited and rejected ICLR 2017 submissions (source pool: the PeerRead dataset). Every experiment is CPU-only numpy so anyone can re-run in minutes. Honest results: replications, nulls, and boundary cases, exactly as they came out.
 
-## Results (as of Dec 9, 2026)
+## Results (as of Dec 10, 2026)
 
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|
@@ -19,6 +19,9 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 | 8 | An Analysis of Feature Regularization for Low-shot Learning | rejected ICLR 2017 | **REPLICATES (benefit), explanation NUANCE** | MNIST base 0-4 -> novel 5-9 nearest-class-mean episodes (50 eps, 3 seeds): feature-norm penalty 1-shot 0.465-0.496 vs 0.436-0.456 baseline, 5-shot 0.647-0.683 vs 0.600-0.632. The transfer benefit replicates. But the paper's "centering effect" explanation does not hold at this scale: the norm penalty raises the within/between-class variance ratio (less centered, 272 -> 311) yet transfers best, while an explicit center penalty (more centered, 214) helps less |
 | 9 | Low-rank passthrough neural networks | rejected ICLR 2017 | **REPLICATES (simplified)** | 20-block residual MLP (width 64, MNIST 8k/1k, Adam, 3 seeds): full-rank blocks 0.914 mean acc (81,920 block params) vs rank-8 factorized 0.901 (20,480, 4.0x fewer) vs rank-8+diagonal 0.904 (21,760). State size decouples from parameter count at ~1 accuracy point, matching the paper's claim at small scale |
 
+| 10 | #Exploration: A Study of Count-Based Exploration for Deep RL (Tang et al.) | rejected ICLR 2017 (later NIPS 2017) | **NULL / NEGATIVE at this scale** | 15x15 two-room gridworld, single corridor, sparse +1 goal, tabular Q-learning (epsilon 0.10), 5 seeds: the epsilon-greedy baseline first reaches the goal at episode 64 and ends at 0.58 success over the last 50 episodes; a count bonus beta/sqrt(N(s)) never reaches the goal in 400 episodes at any beta in 0.001-0.10, and covers fewer states (114 vs 211 of 225). Q is linear in beta while the only reward is the bonus, so the greedy policy is identical for every beta: it loiters in low-count states instead of travelling. A first-visit novelty bonus does help (first goal at episode 100, 0.99 success). A boundary condition on count-based exploration in tabular settings, not a refutation of the paper's hashed high-dimensional regime |
+| 11 | Information Dropout: Learning Optimal Representations Through Noisy Computation (Achille & Soatto) | rejected ICLR 2017 | **INCONCLUSIVE at this scale** | MNIST (6k train), MLP 784-H-10, 8x8 white-patch occlusion at test, 2 seeds. Binary dropout gave the smallest occlusion drop (width 256: 0.427 -> 0.385; width 64: 0.392 -> 0.358); information dropout sat between dropout and no regularization (0.417 and 0.388) with flat clean accuracy. The learned per-unit noise stayed at its initialization (~0.37) for beta from 0.01 to 20, so the adaptive-noise mechanism never engaged in this numpy implementation. Implementation-limited null, not a test of the paper's convnet / Cluttered-MNIST regime |
+
 ## Astrophysics section (new, Dec 9, 2026)
 Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler light curves from MAST), CPU only. Details, figures and exact commands: `astro/README.md`. Why these papers: `astro/DECISIONS.md`.
 
@@ -32,7 +35,7 @@ Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler l
 | A6 | Kepler-1708 b-i full photodynamical fit (Pandora, CPU) | **NULL**: 2 ln B = -5.6 to -1.5 over 4 detrendings (a 5th, cosine, capped at 25 min unconverged, -3.6 to -2.5) vs Kipping's +4.95; inside or below Heller & Hippke's -4 to +2.8. Best moon fit is still ~3 R_earth with chi^2 gain ~22 over 2 transits |
 
 ## Method notes
-- Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
+- Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions, a 15x15 two-room gridworld.
 - Every run is fixed-seed and self-contained; each script writes its own `*_results.json`.
 - Nulls are reported as measured, with the most likely regime explanation; none is claimed as a refutation of the original paper.
 
@@ -46,6 +49,8 @@ Contested exoplanet claims re-run on free NASA data (Exoplanet Archive, Kepler l
 - `disent_repro.py` - row 6
 - `featreg_repro.py` - row 8
 - `lrpt_repro.py` - row 9
+- `countexp_repro.py` - row 10
+- `infodrop_repro.py` - row 11
 - `astro/` - rows A1-A6 (own README, requirements and data fetch scripts)
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

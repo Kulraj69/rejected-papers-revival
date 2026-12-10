@@ -1,0 +1,177 @@
+{
+  "paper": "Information Dropout (Achille & Soatto), arXiv:1611.01353, rejected ICLR 2017",
+  "setup": "MNIST 6000 train, 2000 test, MLP 784-H-10 ReLU, Adam 0.001, 4 epochs, dropout keep 0.5, infodrop beta 0.01",
+  "nuisance": "8x8 white square placed at a random position in each test image",
+  "results": {
+    "none_w64_beta0.01": {
+      "clean_acc": [
+        0.8745,
+        0.8805
+      ],
+      "clean_mean": 0.8775,
+      "occluded_acc": [
+        0.4855,
+        0.485
+      ],
+      "occluded_mean": 0.48524999999999996,
+      "drop": 0.39225,
+      "noise_std_final": [
+        null,
+        null
+      ]
+    },
+    "dropout_w64_beta0.01": {
+      "clean_acc": [
+        0.8615,
+        0.8635
+      ],
+      "clean_mean": 0.8625,
+      "occluded_acc": [
+        0.512,
+        0.498
+      ],
+      "occluded_mean": 0.505,
+      "drop": 0.35750000000000004,
+      "noise_std_final": [
+        null,
+        null
+      ]
+    },
+    "infodrop_w64_beta0.01": {
+      "clean_acc": [
+        0.878,
+        0.878
+      ],
+      "clean_mean": 0.878,
+      "occluded_acc": [
+        0.485,
+        0.496
+      ],
+      "occluded_mean": 0.4905,
+      "drop": 0.3875,
+      "noise_std_final": [
+        0.3638775050640106,
+        0.3635649085044861
+      ]
+    },
+    "none_w256_beta0.01": {
+      "clean_acc": [
+        0.9035,
+        0.8985
+      ],
+      "clean_mean": 0.901,
+      "occluded_acc": [
+        0.482,
+        0.466
+      ],
+      "occluded_mean": 0.474,
+      "drop": 0.42700000000000005,
+      "noise_std_final": [
+        null,
+        null
+      ]
+    },
+    "dropout_w256_beta0.01": {
+      "clean_acc": [
+        0.901,
+        0.894
+      ],
+      "clean_mean": 0.8975,
+      "occluded_acc": [
+        0.506,
+        0.5195
+      ],
+      "occluded_mean": 0.51275,
+      "drop": 0.3847499999999999,
+      "noise_std_final": [
+        null,
+        null
+      ]
+    },
+    "infodrop_w256_beta0.01": {
+      "clean_acc": [
+        0.9005,
+        0.896
+      ],
+      "clean_mean": 0.89825,
+      "occluded_acc": [
+        0.483,
+        0.4795
+      ],
+      "occluded_mean": 0.48124999999999996,
+      "drop": 0.41700000000000004,
+      "noise_std_final": [
+        0.3669454753398895,
+        0.36693352460861206
+      ]
+    },
+    "infodrop_w64_beta0.05": {
+      "clean_acc": [
+        0.8775,
+        0.8775
+      ],
+      "clean_mean": 0.8775,
+      "occluded_acc": [
+        0.4865,
+        0.4945
+      ],
+      "occluded_mean": 0.4905,
+      "drop": 0.38699999999999996,
+      "noise_std_final": [
+        0.36677491664886475,
+        0.3667949438095093
+      ]
+    },
+    "infodrop_w64_beta0.2": {
+      "clean_acc": [
+        0.8775,
+        0.8775
+      ],
+      "clean_mean": 0.8775,
+      "occluded_acc": [
+        0.4865,
+        0.4935
+      ],
+      "occluded_mean": 0.49,
+      "drop": 0.38749999999999996,
+      "noise_std_final": [
+        0.36703523993492126,
+        0.3670424520969391
+      ]
+    },
+    "infodrop_w256_beta0.05": {
+      "clean_acc": [
+        0.9005,
+        0.897
+      ],
+      "clean_mean": 0.8987499999999999,
+      "occluded_acc": [
+        0.483,
+        0.479
+      ],
+      "occluded_mean": 0.481,
+      "drop": 0.41774999999999995,
+      "noise_std_final": [
+        0.3671012222766876,
+        0.3670985698699951
+      ]
+    },
+    "infodrop_w256_beta0.2": {
+      "clean_acc": [
+        0.9005,
+        0.8965
+      ],
+      "clean_mean": 0.8985,
+      "occluded_acc": [
+        0.483,
+        0.479
+      ],
+      "occluded_mean": 0.481,
+      "drop": 0.4175,
+      "noise_std_final": [
+        0.3671053647994995,
+        0.367104709148407
+      ]
+    }
+  }
+}

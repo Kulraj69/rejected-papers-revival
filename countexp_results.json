@@ -1,0 +1,249 @@
+{
+  "paper": "#Exploration (Tang et al.), arXiv:1611.04717, rejected ICLR 2017",
+  "env": "15x15 two-room gridworld, single-cell corridor at (7,7), sparse +1 goal, 300 step cap",
+  "agent": "tabular Q-learning alpha=0.1 gamma=0.99 epsilon=0.10, random tie-breaking",
+  "episodes": 400,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "runs": {
+    "baseline_eps_greedy": {
+      "beta": 0.0,
+      "mode": "count",
+      "per_seed": [
+        {
+          "first_goal_episode": 53,
+          "success_last50": 1.0,
+          "mean_return_last50": 1.0,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 39,
+          "success_last50": 0.1,
+          "mean_return_last50": 0.1,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 38,
+          "success_last50": 1.0,
+          "mean_return_last50": 1.0,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 53,
+          "success_last50": 0.32,
+          "mean_return_last50": 0.32,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 137,
+          "success_last50": 0.46,
+          "mean_return_last50": 0.46,
+          "states_visited": 211
+        }
+      ],
+      "first_goal_episode_mean": 64.0,
+      "success_last50_mean": 0.576,
+      "states_visited_mean": 211.0
+    },
+    "count_bonus_beta_0.001": {
+      "beta": 0.001,
+      "mode": "count",
+      "per_seed": [
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 128
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 107
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 149
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 82
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 105
+        }
+      ],
+      "first_goal_episode_mean": 400.0,
+      "success_last50_mean": 0.0,
+      "states_visited_mean": 114.2
+    },
+    "count_bonus_beta_0.005": {
+      "beta": 0.005,
+      "mode": "count",
+      "per_seed": [
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 128
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 107
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 149
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 82
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 105
+        }
+      ],
+      "first_goal_episode_mean": 400.0,
+      "success_last50_mean": 0.0,
+      "states_visited_mean": 114.2
+    },
+    "count_bonus_beta_0.02": {
+      "beta": 0.02,
+      "mode": "count",
+      "per_seed": [
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 128
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 107
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 149
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 82
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 105
+        }
+      ],
+      "first_goal_episode_mean": 400.0,
+      "success_last50_mean": 0.0,
+      "states_visited_mean": 114.2
+    },
+    "count_bonus_beta_0.10": {
+      "beta": 0.1,
+      "mode": "count",
+      "per_seed": [
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 128
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 107
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 149
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 82
+        },
+        {
+          "first_goal_episode": null,
+          "success_last50": 0.0,
+          "mean_return_last50": 0.0,
+          "states_visited": 105
+        }
+      ],
+      "first_goal_episode_mean": 400.0,
+      "success_last50_mean": 0.0,
+      "states_visited_mean": 114.2
+    },
+    "first_visit_novelty_beta_0.02": {
+      "beta": 0.02,
+      "mode": "novelty",
+      "per_seed": [
+        {
+          "first_goal_episode": 54,
+          "success_last50": 1.0,
+          "mean_return_last50": 1.0,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 184,
+          "success_last50": 1.0,
+          "mean_return_last50": 1.0,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 26,
+          "success_last50": 1.0,
+          "mean_return_last50": 1.0,
+          "states_visited": 208
+        },
+        {
+          "first_goal_episode": 207,
+          "success_last50": 0.98,
+          "mean_return_last50": 0.98,
+          "states_visited": 211
+        },
+        {
+          "first_goal_episode": 30,
+          "success_last50": 0.98,
+          "mean_return_last50": 0.98,
+          "states_visited": 210
+        }
+      ],
+      "first_goal_episode_mean": 100.2,
+      "success_last50_mean": 0.992,
+      "states_visited_mean": 210.2
+    }
+  }
+}

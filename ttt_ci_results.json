@@ -1,0 +1,208 @@
+{
+ "design": "6 seeds, hidden-layer probes vs raw-input control, 70/30 split of all reachable tic-tac-toe states",
+ "n_states": 4520,
+ "per_seed": [
+  {
+   "seed": 0,
+   "immediate_win": {
+    "hidden": 0.8134218289085545,
+    "input": 0.6917404129793511,
+    "majority": 0.5213864306784661
+   },
+   "opponent_threat": {
+    "hidden": 0.8488200589970502,
+    "input": 0.7640117994100295,
+    "majority": 0.7020648967551623
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7168141592920354
+   },
+   "late_game_5plus": {
+    "hidden": 0.9992625368731564,
+    "input": 1.0,
+    "majority": 0.775811209439528
+   }
+  },
+  {
+   "seed": 1,
+   "immediate_win": {
+    "hidden": 0.8252212389380531,
+    "input": 0.6814159292035398,
+    "majority": 0.5353982300884956
+   },
+   "opponent_threat": {
+    "hidden": 0.8510324483775811,
+    "input": 0.7728613569321534,
+    "majority": 0.7197640117994101
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7182890855457227
+   },
+   "late_game_5plus": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7566371681415929
+   }
+  },
+  {
+   "seed": 2,
+   "immediate_win": {
+    "hidden": 0.8281710914454278,
+    "input": 0.6873156342182891,
+    "majority": 0.5464601769911505
+   },
+   "opponent_threat": {
+    "hidden": 0.8436578171091446,
+    "input": 0.7640117994100295,
+    "majority": 0.6998525073746312
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7168141592920354
+   },
+   "late_game_5plus": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7566371681415929
+   }
+  },
+  {
+   "seed": 3,
+   "immediate_win": {
+    "hidden": 0.8185840707964602,
+    "input": 0.6777286135693216,
+    "majority": 0.5103244837758112
+   },
+   "opponent_threat": {
+    "hidden": 0.8421828908554573,
+    "input": 0.7529498525073747,
+    "majority": 0.7160766961651918
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7278761061946903
+   },
+   "late_game_5plus": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7448377581120944
+   }
+  },
+  {
+   "seed": 4,
+   "immediate_win": {
+    "hidden": 0.8289085545722714,
+    "input": 0.6843657817109144,
+    "majority": 0.5081120943952803
+   },
+   "opponent_threat": {
+    "hidden": 0.8539823008849557,
+    "input": 0.7610619469026548,
+    "majority": 0.717551622418879
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7286135693215339
+   },
+   "late_game_5plus": {
+    "hidden": 0.9985250737463127,
+    "input": 1.0,
+    "majority": 0.7595870206489675
+   }
+  },
+  {
+   "seed": 5,
+   "immediate_win": {
+    "hidden": 0.8222713864306784,
+    "input": 0.6991150442477876,
+    "majority": 0.5066371681415929
+   },
+   "opponent_threat": {
+    "hidden": 0.8480825958702065,
+    "input": 0.7699115044247787,
+    "majority": 0.7094395280235988
+   },
+   "center_control": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7168141592920354
+   },
+   "late_game_5plus": {
+    "hidden": 1.0,
+    "input": 1.0,
+    "majority": 0.7566371681415929
+   }
+  }
+ ],
+ "immediate_win": {
+  "hidden_mean": 0.822763028515241,
+  "hidden_ci95": [
+   0.8182153392330381,
+   0.8269419862340216
+  ],
+  "input_mean": 0.6869469026548672,
+  "input_ci95": [
+   0.6816617502458211,
+   0.6927236971484759
+  ],
+  "majority_mean": 0.521386430678466,
+  "hidden_minus_input": 0.13581612586037373,
+  "hidden_beats_input_seeds": 6,
+  "n_seeds": 6
+ },
+ "opponent_threat": {
+  "hidden_mean": 0.8479596853490659,
+  "hidden_ci95": [
+   0.84476401179941,
+   0.8511553588987217
+  ],
+  "input_mean": 0.76413470993117,
+  "input_ci95": [
+   0.7589724680432645,
+   0.7689282202556539
+  ],
+  "majority_mean": 0.7107915437561455,
+  "hidden_minus_input": 0.0838249754178958,
+  "hidden_beats_input_seeds": 6,
+  "n_seeds": 6
+ },
+ "center_control": {
+  "hidden_mean": 1.0,
+  "hidden_ci95": [
+   1.0,
+   1.0
+  ],
+  "input_mean": 1.0,
+  "input_ci95": [
+   1.0,
+   1.0
+  ],
+  "majority_mean": 0.7208702064896757,
+  "hidden_minus_input": 0.0,
+  "hidden_beats_input_seeds": 0,
+  "n_seeds": 6
+ },
+ "late_game_5plus": {
+  "hidden_mean": 0.9996312684365782,
+  "hidden_ci95": [
+   0.9991396263520157,
+   1.0
+  ],
+  "input_mean": 1.0,
+  "input_ci95": [
+   1.0,
+   1.0
+  ],
+  "majority_mean": 0.7583579154375615,
+  "hidden_minus_input": -0.0003687315634217647,
+  "hidden_beats_input_seeds": 0,
+  "n_seeds": 6
+ }
+}

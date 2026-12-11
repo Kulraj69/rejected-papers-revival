@@ -6,9 +6,9 @@
 # makes exploration in a sparse-reward MDP substantially more sample-efficient than plain
 # epsilon-greedy Q-learning.
 #
-# Environment: 30x30 two-room gridworld. A wall at column 15 with a single corridor cell at row 15
-# separates start (0,0) from goal (29,29). Reward +1 on reaching the goal, 0 otherwise, 400 steps max.
-# Agent: tabular Q-learning (alpha 0.1, gamma 0.99, epsilon 0.05) with an optional count bonus.
+# Environment: 15x15 two-room gridworld. A wall at column 7 with a single corridor cell at row 7
+# separates start (0,0) from goal (14,14). Reward +1 on reaching the goal, 0 otherwise, 300 steps max.
+# Agent: tabular Q-learning (alpha 0.1, gamma 0.99, epsilon 0.10) with an optional count bonus.
 import json, math
 import numpy as np
 

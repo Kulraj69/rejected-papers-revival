@@ -4,6 +4,8 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 
 ## Results (as of Dec 11, 2026)
 
+A cross-row synthesis of all fifteen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
+
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|
 | 1 | Regularizing Neural Networks by Penalizing Confident Output Distributions (Pereyra et al.) | rejected ICLR 2017 | **REPLICATES** | MNIST MLP (8k train, 3 seeds), beta=0.5: test acc 0.921 -> 0.937; mean confidence on misclassified examples 0.65 -> 0.35 |

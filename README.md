@@ -2,7 +2,7 @@
 
 Independent replications of under-cited and rejected ICLR 2017 submissions (source pool: the PeerRead dataset). Every experiment is CPU-only numpy so anyone can re-run in minutes. Honest results: replications, nulls, and boundary cases, exactly as they came out.
 
-## Results (as of Dec 11, 2026)
+## Results (as of Dec 17, 2026)
 
 A cross-row synthesis of all fifteen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
 
@@ -24,6 +24,8 @@ A cross-row synthesis of all fifteen rows, including why the failures failed and
 | 4c | Tic-tac-toe probes, seed variance and an input-space control | new | **HOLDS for tactical concepts, WITHDRAWS move count** | 6 seeds, 70/30 split, hidden-layer probe vs a logistic probe on the raw 27-dim input encoding: immediate win 0.823 (CI 0.818-0.827) vs input 0.687, chance 0.521; opponent threat 0.848 (0.845-0.851) vs input 0.764, chance 0.711. Hidden beats input in 6/6 seeds for both. Center control and "late game (5+ moves)" are 1.000 from the raw input as well, so they are not evidence of emergence. With a properly posed binary target, the move-count claim from row 4 does not survive: it was decodable from the input all along |
 | 10 | #Exploration: A Study of Count-Based Exploration for Deep RL | rejected ICLR 2017 | **NULL / NEGATIVE at this scale** | Enumerated gridworld with a tabular Q-learner, 225 states: plain baseline reaches the goal first at episode 64 with 0.58 success and 211/225 states visited. A count bonus with beta 0.001-0.10 never reaches the goal at all, and the learned policy is identical for every beta because Q is linear in the bonus. A first-visit novelty bonus does work (first goal episode 100, 0.99 success), so the failure is specific to count-based scaling in this setting |
 | 11 | Information Dropout: Learning by Noise | rejected ICLR 2017 | **INCONCLUSIVE, implementation-limited** | Synthetic occlusion task with a width-256 encoder: binary dropout gives the smallest occlusion drop, 0.427 -> 0.385. Information dropout lands between plain dropout and no dropout, and the learned noise stays near its initialisation (~0.37) for beta 0.01-20, so the mechanism the paper describes is probably not being trained here. Reported as inconclusive rather than as a replication or a null |
+| 12 | Trained Ternary Quantization (Zhu et al.) | rejected ICLR 2017 | **MECHANISM REPLICATES, "LITTLE DEGRADATION" DOES NOT at this scale** | MNIST MLP (8k train, 20 epochs, 3 seeds), ternary weights {-a,0,+b} with trained scales, Delta=0.7*mean|W|: full precision 0.932 vs ternary 0.907, delta -0.026, same sign 3/3 seeds (-0.021 to -0.032). Curves plateau, so this is not an under-training artifact. Storage: 56% nonzero, ~16x smaller (2-bit weights + 4 floats). The method trains cleanly and compresses as advertised; the 2.6-point accuracy cost is small in absolute terms but is not the near-zero degradation the paper reports at ResNet/AlexNet scale |
+| 13 | DSD: Dense-Sparse-Dense Training (Han et al.) | rejected ICLR 2017 | **NULL at this scale** | Equal-budget control on the same MNIST MLP: dense 14 epochs 0.926 vs DSD 6 dense + 4 sparse (50% pruned) + 4 re-dense 0.921, delta -0.005, same sign 3/3 seeds (-0.004 to -0.006). Best-in-flow comparison gives the same picture (0.929 vs 0.924). Pruning 50% of the weights and re-densifying does not buy accuracy back over simply training dense for the same number of epochs - consistent with the paper's gains needing large over-parameterized ImageNet-scale models |
 
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
@@ -43,5 +45,7 @@ A cross-row synthesis of all fifteen rows, including why the failures failed and
 - `lrpt_repro.py` - row 9
 - `countexp_repro.py` - row 10
 - `infodrop_repro.py` - row 11
+- `ttq_repro.py` - row 12
+- `dsd_repro.py` - row 13
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

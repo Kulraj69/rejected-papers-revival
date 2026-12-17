@@ -4,7 +4,7 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 
 ## Results (as of Dec 17, 2026)
 
-A cross-row synthesis of all fifteen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
+A cross-row synthesis of all seventeen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
 
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|

@@ -4,7 +4,7 @@ Independent replications of under-cited and rejected ICLR 2017 submissions (sour
 
 ## Results (as of Dec 17, 2026)
 
-A cross-row synthesis of all seventeen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
+A cross-row synthesis of all eighteen rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
 
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|
@@ -26,6 +26,7 @@ A cross-row synthesis of all seventeen rows, including why the failures failed a
 | 11 | Information Dropout: Learning by Noise | rejected ICLR 2017 | **INCONCLUSIVE, implementation-limited** | Synthetic occlusion task with a width-256 encoder: binary dropout gives the smallest occlusion drop, 0.427 -> 0.385. Information dropout lands between plain dropout and no dropout, and the learned noise stays near its initialisation (~0.37) for beta 0.01-20, so the mechanism the paper describes is probably not being trained here. Reported as inconclusive rather than as a replication or a null |
 | 12 | Trained Ternary Quantization (Zhu et al.) | rejected ICLR 2017 | **MECHANISM REPLICATES, "LITTLE DEGRADATION" DOES NOT at this scale** | MNIST MLP (8k train, 20 epochs, 3 seeds), ternary weights {-a,0,+b} with trained scales, Delta=0.7*mean|W|: full precision 0.932 vs ternary 0.907, delta -0.026, same sign 3/3 seeds (-0.021 to -0.032). Curves plateau, so this is not an under-training artifact. Storage: 56% nonzero, ~16x smaller (2-bit weights + 4 floats). The method trains cleanly and compresses as advertised; the 2.6-point accuracy cost is small in absolute terms but is not the near-zero degradation the paper reports at ResNet/AlexNet scale |
 | 13 | DSD: Dense-Sparse-Dense Training (Han et al.) | rejected ICLR 2017 | **NULL at this scale** | Equal-budget control on the same MNIST MLP: dense 14 epochs 0.926 vs DSD 6 dense + 4 sparse (50% pruned) + 4 re-dense 0.921, delta -0.005, same sign 3/3 seeds (-0.004 to -0.006). Best-in-flow comparison gives the same picture (0.929 vs 0.924). Pruning 50% of the weights and re-densifying does not buy accuracy back over simply training dense for the same number of epochs - consistent with the paper's gains needing large over-parameterized ImageNet-scale models |
+| 14 | Nonparametric Neural Networks | rejected ICLR 2017 | **DOES NOT HOLD at this scale: growth underperforms a fixed net of the same final size** | MNIST MLP, 24 epochs, 3 seeds, SGD+momentum (the paper's AdaRad is not implemented - stated, not papered over). Fixed widths: 8 -> 0.842, 32 -> 0.931, 88 -> 0.943, 128 -> 0.948, 256 -> 0.948. Growth with a conservative stopping rule reached 24-32 units and 0.888. Growth on every second epoch reached 88 units and 0.921. At the same final size, fixed beats grown by 2.2 points (0.943 vs 0.921), 3/3 seeds. Growth does beat the size it started from, so the mechanism runs; it just does not substitute for a size search here. The missing optimizer and the momentum reset at each growth are the most likely causes, and that is a limitation of this replication rather than a refutation |
 
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
@@ -47,5 +48,6 @@ A cross-row synthesis of all seventeen rows, including why the failures failed a
 - `infodrop_repro.py` - row 11
 - `ttq_repro.py` - row 12
 - `dsd_repro.py` - row 13
+- `npnn_repro.py` - row 14
 
 Maintained by Kulraj Singh. Issues and corrections welcome.

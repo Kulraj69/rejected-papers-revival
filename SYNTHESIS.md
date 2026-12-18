@@ -87,3 +87,10 @@ Two more rows, both from the same PeerRead ICLR 2017 pool, both compression-moti
 
 - **Row 12 (Trained Ternary Quantization)** is the first row here where the *mechanism* clearly works and the *headline claim* does not survive scale-down. Ternary weights with trained scales train without instability and give a real 16x storage reduction; they cost 2.6 accuracy points on an 8k-sample MNIST MLP, and the ternary curves plateau rather than closing the gap with more epochs. That is a smaller penalty than the paper's near-zero, but it is not near-zero, and it appears in 3/3 seeds.
 - **Row 13 (DSD)** is a clean null against an equal-budget dense control. The important methodological point: DSD's published gains are compared against a dense baseline that trains the *same* number of epochs, so the fair test here keeps total epochs fixed. Under that control, prune-and-re-densify returns 0.5 points *below* dense, 3/3 seeds. Nothing here contradicts the paper's ImageNet results; it says the regularizing effect needs a model with enough redundancy that 50% pruning is nearly free in the first place.
+
+
+## Update 2026-12-18: row 14 (nonparametric neural networks)
+
+The interesting thing here is a negative result with a clean control. Growth does what it says mechanically: the network starts at 8 units, gains units when validation stalls, and accuracy rises with each growth. What it does not do is match a fixed network of the same final size. At 88 units the grown net lands 2.2 points below a fixed 88, in all three seeds, and the conservative stopping rule parks it at 24-32 units where a fixed 32 is 4 points better.
+
+Two honest caveats belong with the number. The paper's AdaRad optimizer is not implemented, and each growth resets the momentum buffers, so the grown arms are handicapped in a way the paper's own training is not. This row therefore says "growth as implemented here does not replace a size search", not "the method is wrong". It is the first row in this set where the limitation is on my side of the fence, and it is labelled that way.

@@ -94,3 +94,10 @@ Two more rows, both from the same PeerRead ICLR 2017 pool, both compression-moti
 The interesting thing here is a negative result with a clean control. Growth does what it says mechanically: the network starts at 8 units, gains units when validation stalls, and accuracy rises with each growth. What it does not do is match a fixed network of the same final size. At 88 units the grown net lands 2.2 points below a fixed 88, in all three seeds, and the conservative stopping rule parks it at 24-32 units where a fixed 32 is 4 points better.
 
 Two honest caveats belong with the number. The paper's AdaRad optimizer is not implemented, and each growth resets the momentum buffers, so the grown arms are handicapped in a way the paper's own training is not. This row therefore says "growth as implemented here does not replace a size search", not "the method is wrong". It is the first row in this set where the limitation is on my side of the fence, and it is labelled that way.
+
+
+## Update 2026-12-19: row 15 (binary autoencoding with pairwise correlations)
+
+A positive result with a small, honest scope. Swapping the decoder update for a closed-form fit on the pairwise correlations between codes and inputs, and alternating that with an encoder step, beat joint straight-through SGD at every code size tested, in all three seeds: 3.9 bit-error points at 16 bits, 1.9 at 32, 1.6 at 64. The shrinking gain with code size is the interesting part, because it is the pattern the paper's argument predicts rather than a number that could come from either arm being badly tuned.
+
+What this row does not show: the paper's actual claim is worst-case optimality from a minimax formulation, and I implemented only the convex decoder step, not the minimax objective. So the row is evidence that the correlation-based step is worth having, not evidence that their guarantee holds.

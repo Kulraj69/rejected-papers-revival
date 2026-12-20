@@ -1,0 +1,36 @@
+{
+  "paper": "Dropout with Expectation-Linear Regularization",
+  "note": "MNIST MLP 784-256-10, 8k/1k, 20 epochs, keep=0.5, K=3 MC masks, non-inverted dropout",
+  "results": {
+    "plain": {
+      "accs": [
+        0.951,
+        0.95,
+        0.946
+      ],
+      "mean": 0.9489999999999998,
+      "std": 0.0021602468994692888
+    },
+    "elr0.1": {
+      "accs": [
+        0.946,
+        0.942,
+        0.949
+      ],
+      "mean": 0.9456666666666665,
+      "std": 0.002867441755680878
+    },
+    "elr1.0": {
+      "accs": [
+        0.085,
+        0.085,
+        0.085
+      ],
+      "mean": 0.085,
+      "std": 0.0
+    },
+    "delta_elr0.1_minus_plain": -0.0033333333333332993,
+    "delta_elr1.0_minus_plain": -0.8639999999999999,
+    "seconds": 73.7
+  }
+}

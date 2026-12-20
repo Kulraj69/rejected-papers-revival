@@ -1,0 +1,37 @@
+{
+  "paper": "Incremental Network Quantization",
+  "note": "MNIST MLP 784-256-10, 8k/1k, 22 epochs total",
+  "results": {
+    "full": {
+      "accs": [
+        0.955,
+        0.948,
+        0.956
+      ],
+      "mean": 0.953,
+      "std": 0.0035590260840104404
+    },
+    "oneshot": {
+      "accs": [
+        0.955,
+        0.946,
+        0.96
+      ],
+      "mean": 0.9536666666666666,
+      "std": 0.005792715732327594
+    },
+    "inq": {
+      "accs": [
+        0.955,
+        0.946,
+        0.959
+      ],
+      "mean": 0.9533333333333333,
+      "std": 0.005436502143433369
+    },
+    "delta_inq_minus_oneshot": -0.0003333333333332966,
+    "delta_inq_minus_full": 0.0003333333333332966,
+    "bits_per_weight": 4.2,
+    "seconds": 67.0
+  }
+}

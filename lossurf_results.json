@@ -1,0 +1,66 @@
+{
+  "paper": "An Empirical Analysis of Deep Network Loss Surfaces",
+  "note": "MNIST MLP 784-256-10, 8k/1k, 15 epochs, 3 seeds; sharpness = top Hessian eigenvalue of train CE via power iteration",
+  "results": {
+    "small_batch_32": [
+      {
+        "seed": 0,
+        "train_acc": 1.0,
+        "test_acc": 0.962,
+        "gap": 0.038000000000000034,
+        "top_eig": 0.023050886931520312
+      },
+      {
+        "seed": 1,
+        "train_acc": 1.0,
+        "test_acc": 0.955,
+        "gap": 0.04500000000000004,
+        "top_eig": 0.010360462984957953
+      },
+      {
+        "seed": 2,
+        "train_acc": 1.0,
+        "test_acc": 0.959,
+        "gap": 0.041000000000000036,
+        "top_eig": 0.011315494363685924
+      }
+    ],
+    "large_batch_512": [
+      {
+        "seed": 0,
+        "train_acc": 0.984125,
+        "test_acc": 0.926,
+        "gap": 0.05812499999999998,
+        "top_eig": 2.6738919481842194
+      },
+      {
+        "seed": 1,
+        "train_acc": 0.9845,
+        "test_acc": 0.928,
+        "gap": 0.056499999999999995,
+        "top_eig": 2.9020241512918403
+      },
+      {
+        "seed": 2,
+        "train_acc": 0.98425,
+        "test_acc": 0.932,
+        "gap": 0.05224999999999991,
+        "top_eig": 2.007689086307536
+      }
+    ],
+    "small_batch_32_mean": {
+      "train_acc": 1.0,
+      "test_acc": 0.9586666666666667,
+      "gap": 0.04133333333333337,
+      "top_eig": 0.014908948093388061
+    },
+    "large_batch_512_mean": {
+      "train_acc": 0.9842916666666667,
+      "test_acc": 0.9286666666666666,
+      "gap": 0.05562499999999996,
+      "top_eig": 2.527868395261198
+    },
+    "corr_sharpness_gap": 0.9565835524513179,
+    "seconds": 24.8
+  }
+}

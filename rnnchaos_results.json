@@ -1,0 +1,115 @@
+{
+  "paper": "A Recurrent Neural Network without Chaos (thesis test)",
+  "note": "copying task, hidden 64, 2 seeds per spectral radius, 1500 Adam steps, two difficulty settings",
+  "results": {
+    "hard_L10_D20": {
+      "0.5": {
+        "lyapunov_init": -0.7072346274771587,
+        "exact": [
+          0.0,
+          0.0
+        ],
+        "token": [
+          0.139,
+          0.148
+        ],
+        "mean_exact": 0.0,
+        "mean_token": 0.14350000000000002
+      },
+      "1.0": {
+        "lyapunov_init": -0.04476651533253568,
+        "exact": [
+          0.0,
+          0.005
+        ],
+        "token": [
+          0.2535,
+          0.561
+        ],
+        "mean_exact": 0.0025,
+        "mean_token": 0.40725
+      },
+      "1.5": {
+        "lyapunov_init": 0.06643932834040969,
+        "exact": [
+          0.0,
+          0.0
+        ],
+        "token": [
+          0.1645,
+          0.304
+        ],
+        "mean_exact": 0.0,
+        "mean_token": 0.23425
+      },
+      "2.5": {
+        "lyapunov_init": 0.21842124259636436,
+        "exact": [
+          0.0,
+          0.0
+        ],
+        "token": [
+          0.2265,
+          0.1675
+        ],
+        "mean_exact": 0.0,
+        "mean_token": 0.197
+      }
+    },
+    "easy_L5_D10": {
+      "0.5": {
+        "lyapunov_init": -0.7072346274771587,
+        "exact": [
+          0.495,
+          0.375
+        ],
+        "token": [
+          0.879,
+          0.81
+        ],
+        "mean_exact": 0.435,
+        "mean_token": 0.8445
+      },
+      "1.0": {
+        "lyapunov_init": -0.04476651533253568,
+        "exact": [
+          1.0,
+          0.0
+        ],
+        "token": [
+          1.0,
+          0.122
+        ],
+        "mean_exact": 0.5,
+        "mean_token": 0.5609999999999999
+      },
+      "1.5": {
+        "lyapunov_init": 0.06643932834040969,
+        "exact": [
+          0.87,
+          1.0
+        ],
+        "token": [
+          0.973,
+          1.0
+        ],
+        "mean_exact": 0.935,
+        "mean_token": 0.9864999999999999
+      },
+      "2.5": {
+        "lyapunov_init": 0.21842124259636436,
+        "exact": [
+          0.0,
+          0.0
+        ],
+        "token": [
+          0.3,
+          0.276
+        ],
+        "mean_exact": 0.0,
+        "mean_token": 0.28800000000000003
+      }
+    },
+    "seconds": 46.0
+  }
+}

@@ -2,9 +2,9 @@
 
 Independent replications of under-cited and rejected ICLR 2017 submissions (source pool: the PeerRead dataset). Every experiment is CPU-only numpy so anyone can re-run in minutes. Honest results: replications, nulls, and boundary cases, exactly as they came out.
 
-## Results (as of Dec 20, 2026)
+## Results (as of Dec 21, 2026)
 
-A cross-row synthesis of all twenty-one rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
+A cross-row synthesis of all twenty-three rows, including why the failures failed and what the runs do not show, is in [SYNTHESIS.md](SYNTHESIS.md).
 
 | # | Paper | Status | Result | Key numbers |
 |---|-------|--------|--------|-------------|
@@ -30,6 +30,8 @@ A cross-row synthesis of all twenty-one rows, including why the failures failed 
 | 15 | Optimal Binary Autoencoding with Pairwise Correlations | rejected ICLR 2017 | **REPLICATES in the narrow sense: the convex correlation decoder beats joint SGD** | Binarised MNIST (784 bits, 8k train, 3 seeds), bit error rate on held-out images. Correlation-fit decoder with an alternating encoder step against joint straight-through SGD: k=16 0.087 vs 0.126 (delta -3.9 points), k=32 0.071 vs 0.090 (-1.9), k=64 0.055 vs 0.071 (-1.6). The gain shrinks as the code grows, which is what the paper's argument predicts. Caveat: the minimax objective itself is not implemented, so this shows the correlation-based convex decoder step helps rather than that the worst-case-optimal claim holds |
 | 16 | Incremental Network Quantization (Zhou et al.) | rejected ICLR 2017 | **LOSSLESS REPLICATES, the incremental part is NULL at this scale** | MNIST MLP (8k train, 22 epochs, 3 seeds), every weight forced to a power of two in [2^-8, 2^s] (about 4.2 bits including the sign): full precision 0.953, quantize everything at once then fine-tune with a straight-through estimator 0.954, three-stage incremental quantization (50% / 75% / 100%, retraining only the not-yet-quantized weights) 0.953. Power-of-two weights cost nothing here, but the staged schedule buys nothing over quantizing everything at once, because the straight-through fine-tune recovers the same accuracy |
 | 17 | Dropout with Expectation-Linear Regularization (Ma et al.) | rejected ICLR 2017 | **NULL at this scale, and strongly lambda-sensitive** | MNIST MLP with dropout (keep 0.5, 3 Monte-Carlo masks, 8k train, 20 epochs, 3 seeds): plain dropout 0.949, penalty weight 0.1 gives 0.946 (delta -0.3 points, same sign 2/3 seeds), penalty weight 1.0 collapses to chance level 0.085 in all 3 seeds, because pulling the dropout average onto the deterministic network that hard leaves the masked paths no gradient. Only two penalty weights were tried, so this is a null on the paper's benefit at this scale plus a warning about the penalty's scale, not a refutation |
+| 18 | An Empirical Analysis of Deep Network Loss Surfaces (Im, Tao, Branson) | rejected ICLR 2017 | **REPLICATES: sharpness tracks the generalisation gap** | MNIST MLP (8k/1k, 15 epochs, 3 seeds), sharpness measured as the top Hessian eigenvalue of the training cross-entropy by power iteration. Small batch (32): top eigenvalue 0.015, gap 0.041, test accuracy 0.959. Large batch (512): top eigenvalue 2.53, about 170x sharper, gap 0.056, test accuracy 0.929. Correlation between sharpness and gap across all six models 0.96, ordering holds in 3/3 seeds. The flatness story holds at this scale, though the practical effect is a 3-point accuracy difference rather than a dramatic one |
+| 19 | A Recurrent Neural Network without Chaos (Laurent, von Brecht) | rejected ICLR 2017 | **PARTIAL: strong chaos kills learning, but non-chaotic is not the winning regime** | Copying task, hidden 64, 2 seeds, orthogonal recurrent matrix scaled to spectral radius rho, Lyapunov exponent measured directly. Exponents: rho 0.5 gives -0.707, 1.0 gives -0.045, 1.5 gives +0.066, 2.5 gives +0.218. On the easy task (5 symbols, delay 10): rho 2.5, strongly chaotic, never learned (exact match 0 in both seeds); rho 0.5, contractive, reached 0.50 and 0.38; rho 1.5, mildly chaotic, was the most reliable learner at 0.87 and 1.00; rho 1.0, near-zero exponent, was unstable across seeds at 1.00 and 0.00. On the harder task (10 symbols, delay 20) nothing reached exact match and token accuracy peaked at the near-zero exponent. So the direction of the thesis holds, chaos does hurt, but the best regime here was mildly chaotic rather than non-chaotic, and the near-critical point was the least stable. Caveat: this tests the thesis, not the paper's own architecture, which I do not have |
 
 ## Method notes
 - Data: MNIST (idx gzip), synthetic shapes, enumerated tic-tac-toe states, sampled Connect Four random-playout positions.
@@ -55,5 +57,7 @@ A cross-row synthesis of all twenty-one rows, including why the failures failed 
 - `bin_ae_repro.py` - row 15
 - `inq_repro.py` - row 16
 - `elr_repro.py` - row 17
+- `lossurf_repro.py` - row 18
+- `rnnchaos_repro.py` - row 19
 
 Maintained by Kulraj Singh. Issues and corrections welcome.
